@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game">
+        <h1>🐍 SNAKE GAME</h1>
+
+        <div class="score">
+            Score: <span id="score">0</span>
+        </div>
+
+        <canvas id="board" width="400" height="400"></canvas>
+
+        <div id="message"></div>
+
+        <button onclick="startGame()">Restart Game</button>
+
+        <div class="controls">
+            <span></span>
+            <button onclick="changeDirection('UP')">⬆️</button>
+            <span></span>
+
+            <button onclick="changeDirection('LEFT')">⬅️</button>
+            <button onclick="changeDirection('DOWN')">⬇️</button>
+            <button onclick="changeDirection('RIGHT')">➡️</button>
+        </div>
+
+        <p>Use Arrow Keys or buttons to move!</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
